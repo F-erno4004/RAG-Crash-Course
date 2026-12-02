@@ -1,0 +1,18 @@
+[project]
+name = "rag-crash-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "numpy>=2.5.5",
+    "pymupdf>=2.2",
+    "pypdf>=7.2.0",
+    "scikit-learn>=1.9.1",
+    "sentence-transformers>=6.3.0",
+]
