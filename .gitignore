@@ -10,3 +10,5 @@ wheels/
 .venv
 
 vector_store
+
+data
